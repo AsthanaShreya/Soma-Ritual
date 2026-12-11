@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#243c2a">
+<meta name="description" content="Soma Ritual — an Ayurvedic Ratricharya night-care ritual. Rest. Rejuvenate. Repeat.">
+<title>Soma Ritual | Ratricharya Night Care</title>
+<style>
+:root{--forest:#071a3b;--moss:#344b70;--sage:#b9a16d;--sage2:#e9e2d2;--cream:#f4efdf;--paper:#fbf8ef;--gold:#c5ad78;--ink:#1b2740;--muted:#667085}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit}button{font:inherit}.topbar{background:var(--forest);color:#f6f0df;text-align:center;padding:9px 14px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px max(5vw,20px);background:var(--paper);position:sticky;top:0;z-index:5;border-bottom:1px solid #e7dfce}.brand{font-size:25px;letter-spacing:1px;color:var(--forest);text-decoration:none}.brand small{display:block;font:9px Arial,sans-serif;letter-spacing:4px;text-align:center;margin-top:3px}.navlinks{display:flex;gap:25px;align-items:center;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--moss)}.cartpill{border:1px solid var(--gold);border-radius:30px;padding:9px 14px;background:transparent;cursor:pointer;color:var(--forest)}.hero{background:linear-gradient(110deg,rgba(4,19,48,.94),rgba(10,34,72,.78)),url('assets/ratricharya-manual.jpg') center 42%/cover;min-height:570px;display:grid;place-items:center;text-align:center;color:#fff7e7;padding:70px 20px}.hero-inner{max-width:760px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#e0c98f}.hero h1{font-size:clamp(48px,8vw,86px);font-weight:normal;line-height:.98;margin:20px 0}.hero p{font-size:20px;font-style:italic;line-height:1.5;color:#f1e8d3}.btn{display:inline-block;background:var(--gold);color:#fffdf5;text-decoration:none;border:0;padding:14px 25px;letter-spacing:1.5px;text-transform:uppercase;font:11px Arial,sans-serif;cursor:pointer;margin-top:18px}.btn:hover{background:#967b43}.section{padding:78px max(6vw,22px)}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.kicker{font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--moss)}h2{font-size:clamp(32px,4vw,46px);font-weight:normal;color:var(--forest);margin:12px 0}.section-head p,.intro p{color:var(--muted);line-height:1.8;font-size:16px}.intro{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.intro img{width:100%;max-height:450px;object-fit:contain;mix-blend-mode:multiply}.intro h2{line-height:1.15}.products{background:#fdfaf2}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:auto}.product{background:#fffdf7;border:1px solid #e9e0cd;padding:18px;text-align:center;display:flex;flex-direction:column}.product-art{height:190px;background:linear-gradient(145deg,#e8ecdf,#f7efdc);display:grid;place-items:center;color:var(--forest);font-size:68px;position:relative;overflow:hidden}.product-art:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #b9aa7c;border-radius:50%;opacity:.55}.product h3{font-size:25px;font-weight:normal;color:var(--forest);margin:20px 0 8px}.product p{font:14px/1.6 Arial,sans-serif;color:var(--muted);min-height:45px}.price{font:20px Georgia;color:var(--forest);margin:8px 0 14px}.product button{margin-top:auto;background:var(--forest);color:white;border:0;padding:12px;cursor:pointer;font:11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}.product button:hover{background:var(--moss)}.bundles{background:var(--sage2)}.bundle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;gap:22px}.bundle{background:var(--paper);padding:30px;text-align:center;border:1px solid #c9d1bf;position:relative}.bundle.featured{border:2px solid var(--gold)}.bundle .tag{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--moss);text-transform:uppercase}.bundle h3{font-size:28px;font-weight:normal;color:var(--forest);margin:12px}.bundle .amount{font-size:43px;color:var(--forest)}.bundle p{font:14px/1.7 Arial,sans-serif;color:var(--muted)}.bundle button{background:var(--forest);color:#fff;border:0;padding:13px 22px;cursor:pointer;font:11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}.routine{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;background:var(--cream)}.routine img{width:100%;height:auto;box-shadow:0 12px 35px #51452a20}.routine ol{padding-left:20px}.routine li{padding:0 0 15px 8px;line-height:1.6}.routine strong{color:var(--forest)}.note{font:12px/1.6 Arial,sans-serif;color:var(--muted)}.contact{background:var(--forest);color:#f6f0df;text-align:center;padding:70px 20px}.contact h2{color:#f6f0df}.contact p{line-height:1.8;color:#e5dfd0}.contact a{color:#d9c493}.footer{background:#04132e;color:#d9d6c6;text-align:center;padding:20px;font:11px Arial,sans-serif;letter-spacing:1px}.cart-panel{position:fixed;right:18px;bottom:18px;background:#fffdf7;border:1px solid var(--gold);box-shadow:0 8px 35px #0002;width:min(360px,calc(100vw - 36px));padding:20px;z-index:10;display:none}.cart-panel.open{display:block}.cart-panel h3{margin:0 0 12px;color:var(--forest);font-size:23px;font-weight:normal}.cart-items{font:13px/1.7 Arial,sans-serif;max-height:180px;overflow:auto}.cart-total{border-top:1px solid #ddd3bd;margin-top:10px;padding-top:10px;display:flex;justify-content:space-between;font-weight:bold}.cart-actions{display:flex;gap:8px;margin-top:14px}.cart-actions button{flex:1;padding:11px 8px;border:0;cursor:pointer;font:10px Arial,sans-serif;letter-spacing:.7px;text-transform:uppercase}.checkout{background:var(--forest);color:white}.close{background:#e8e2d4;color:var(--forest)}.empty{color:var(--muted)}@media(max-width:760px){.nav{flex-wrap:wrap}.navlinks{order:3;width:100%;justify-content:center;gap:15px;font-size:10px}.hero{min-height:480px}.intro,.routine{grid-template-columns:1fr}.intro img{max-height:300px}.product-grid{grid-template-columns:1fr;max-width:420px}.product-art{height:160px}.bundle-grid{grid-template-columns:1fr;max-width:420px;margin:auto}.section{padding:58px 20px}}
+</style>
+</head>
+<body>
+<div class="topbar">Ancient wisdom for your modern night · Rest. Rejuvenate. Glow.</div>
+<nav class="nav">
+<a class="brand" href="#home">Soma Ritual<small>RATRICHARYA KIT</small></a>
+<div class="navlinks"><a href="#story">Our story</a><a href="#collection">Collection</a><a href="#bundles">Kits</a><a href="#routine">Night ritual</a><a href="#contact">Contact</a></div>
+<button class="cartpill" onclick="toggleCart()">Bag (<span id="cartCount">0</span>)</button>
+</nav>
+<header class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">The art of winding down</div>
+<h1>Make night<br>your ritual.</h1>
+<p>Rest. Rejuvenate. Repeat.</p>
+<p style="font-size:15px;max-width:590px;margin:12px auto">A thoughtfully curated Ratricharya-inspired self-care collection for the moments between a busy day and a restful night.</p>
+<a class="btn" href="#collection">Explore the collection</a>
+</div></header>
+<section class="section intro" id="story">
+<div><div class="kicker">Our philosophy</div><h2>Rooted in tradition.<br>Made for your night.</h2>
+<p>Soma Ritual brings the spirit of Ayurvedic Ratricharya into a simple, approachable night-care routine. Small acts of care can help you slow down, reconnect and make space for rest.</p>
+<p>Our collection is designed around comforting rituals for the feet, eyes and navel — a gentle reminder to end the day with intention.</p>
+<a class="btn" href="#routine">Discover the ritual</a></div>
+<img src="assets/logo.jpg" alt="Soma Ritual Ratricharya Kit logo">
+</section>
+<section class="section products" id="collection">
+<div class="section-head"><div class="kicker">The night-care collection</div><h2>Three little rituals</h2><p>Choose an individual ritual or bring them together as part of your evening routine.</p></div>
+<div class="product-grid">
+<article class="product"><div class="product-art">✧<span style="position:absolute;font-size:48px">♧</span></div><h3>Pada Veda</h3><p>Foot mask · A nourishing, comforting step for tired feet.</p><div class="price">₹49</div><button onclick="addItem('Pada Veda – Foot Mask',49)">Add to bag</button></article>
+<article class="product"><div class="product-art">☾</div><h3>Netra Shanti</h3><p>Eye patches · 10 pairs · A cool, refreshing pause for the under-eye area.</p><div class="price">₹39</div><button onclick="addItem('Netra Shanti – Eye Patches (10 pairs)',39)">Add to bag</button></article>
+<article class="product"><div class="product-art">❀</div><h3>Nabhi Dhara</h3><p>Navel-care patches · 10 pairs · A simple addition to your night routine.</p><div class="price">₹69</div><button onclick="addItem('Nabhi Dhara – Navel Care (10 pairs)',69)">Add to bag</button></article>
+</div>
+<p class="note" style="text-align:center;margin:25px auto 0;max-width:760px">Individual prices are provisional suggested prices for this website draft. Confirm final pricing after checking packaging, ingredient, production and delivery costs. Product descriptions are cosmetic/self-care descriptions, not medical claims.</p>
+</section>
+<section class="section bundles" id="bundles">
+<div class="section-head"><div class="kicker">A complete night-care set</div><h2>Choose your ritual kit</h2><p>Thoughtful self-care, made easy to begin and simple to continue.</p></div>
+<div class="bundle-grid">
+<div class="bundle"><div class="tag">A week of winding down</div><h3>7-Day Ritual Kit</h3><div class="amount">₹399</div><p>A one-week introduction to the Soma Ritual night-care collection.</p><button onclick="addItem('7-Day Ritual Kit',399)">Add 7-day kit</button></div>
+<div class="bundle featured"><div class="tag">Best value · 30 days</div><h3>30-Day Ritual Kit</h3><div class="amount">₹1,199</div><p>A month of mindful night-care rituals. Under ₹1,299.</p><button onclick="addItem('30-Day Ritual Kit',1199)">Add 30-day kit</button></div>
+</div>
+</section>
+<section class="section routine" id="routine">
+<div><div class="kicker">Your evening, gently reset</div><h2>The Ratricharya manual</h2>
+<p>Let the day settle with a few simple habits. Use the manual as a gentle guide, and follow each product's own directions.</p>
+<ol><li><strong>Enjoy a light dinner</strong><br>Choose a comfortable, easy-to-digest meal.</li><li><strong>Take a little walk</strong><br>Make time for a calm pause after dinner.</li><li><strong>Reduce screen time</strong><br>Give your eyes and mind a break before bed.</li><li><strong>Follow your self-care ritual</strong><br>Use your chosen Soma Ritual products as directed.</li><li><strong>Sleep on time</strong><br>Create a quiet, comfortable bedtime routine.</li></ol>
+<p class="note">The routine card is educational and inspired by traditional wellness practices. It is not a substitute for medical advice. Avoid applying products to irritated or broken skin; discontinue use if irritation occurs.</p>
+<a class="btn" href="assets/ratricharya-manual.jpg" target="_blank" rel="noopener">View routine card</a>
+</div><img src="assets/ratricharya-manual.jpg" alt="Soma Ritual Ratricharya routine card">
+</section>
+<section class="section" style="text-align:center;background:#fffaf0">
+<div class="section-head"><div class="kicker">Find us on Instagram</div><h2>Stay close to the ritual</h2><p>Follow <a href="https://www.instagram.com/_soma.rituals/" target="_blank" rel="noopener">@_soma.rituals</a> for updates, product details and everyday night-care inspiration.</p></div>
+<img src="assets/instagram-qr.jpg" alt="Instagram QR code for Soma Ritual" style="width:min(230px,70vw);display:block;margin:auto;border-radius:12px">
+</section>
+<section class="contact" id="contact"><div class="kicker" style="color:#d9c493">A note from Soma Ritual</div><h2>We would love to hear from you.</h2><p>For product enquiries, kit orders and collaborations:</p><p><a href="mailto:somaritual_@gmail.com">somaritual_@gmail.com</a></p><p><a href="https://www.instagram.com/_soma.rituals/" target="_blank" rel="noopener">Instagram · @_soma.rituals</a></p></section>
+<footer class="footer">SOMA RITUAL · RATRICHARYA KIT · REST. REJUVENATE. REPEAT.</footer>
+<div class="cart-panel" id="cartPanel"><h3>Your ritual bag</h3><div class="cart-items" id="cartItems"><span class="empty">Your bag is waiting for a ritual.</span></div><div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div><div class="cart-actions"><button class="close" onclick="toggleCart()">Continue browsing</button><button class="checkout" onclick="checkout()">Enquire / order</button></div></div>
+<script>
+let cart=[];
+function addItem(name,price){cart.push({name,price});renderCart();document.getElementById('cartPanel').classList.add('open')}
+function renderCart(){document.getElementById('cartCount').textContent=cart.length;document.getElementById('cartItems').innerHTML=cart.length?cart.map((x,i)=>`<div style="display:flex;justify-content:space-between;gap:10px"><span>${x.name}</span><span>₹${x.price} <button aria-label="Remove item" onclick="removeItem(${i})" style="border:0;background:none;color:#8b4b3e;cursor:pointer">×</button></span></div>`).join(''):'<span class="empty">Your bag is waiting for a ritual.</span>';document.getElementById('cartTotal').textContent='₹'+cart.reduce((s,x)=>s+x.price,0)}
+function removeItem(i){cart.splice(i,1);renderCart()}
+function toggleCart(){document.getElementById('cartPanel').classList.toggle('open')}
+function checkout(){if(!cart.length){alert('Please add a product or kit first.');return}let lines=cart.map(x=>`${x.name} — ₹${x.price}`).join('%0D%0A');let total=cart.reduce((s,x)=>s+x.price,0);let subject=encodeURIComponent('Soma Ritual order enquiry');let body=encodeURIComponent('Hello Soma Ritual,\n\nI would like to enquire about:\n'+cart.map(x=>`${x.name} — ₹${x.price}`).join('\n')+'\n\nTotal: ₹'+total+'\n\nPlease share the next steps.');window.location.href='mailto:somaritual_@gmail.com?subject='+subject+'&body='+encodeURIComponent(body)}
+</script>
+</body></html>
